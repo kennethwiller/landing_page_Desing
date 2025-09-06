@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designer Photoshop - Portfólio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h2>Designer Gráfico</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Olá<span class="accent">.</span></h1>
+                    <h2>Eu sou <span class="highlight">Hellery Willer</span></h2>
+                    <h3>Designer Gráfico</h3>
+                    <p>Especialista em design gráfico e manipulação digital, criando visuais impactantes e profissionais para sua marca.</p>
+                    <div class="hero-buttons">
+                        <a href="#portfolio" class="btn btn-primary">Ver Portfólio</a>
+                        <a href="#contact" class="btn btn-secondary">Contato</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-placeholder">
+                        <svg width="300" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="150" cy="150" r="140" fill="#f8f9fa" stroke="#e9ecef" stroke-width="2"/>
+                            <circle cx="150" cy="120" r="40" fill="#dee2e6"/>
+                            <path d="M80 220 Q150 180 220 220" stroke="#dee2e6" stroke-width="3" fill="none"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <div class="skills-preview">
+                <span>Photoshop</span>
+                <span>Illustrator</span>
+                <span>Design Gráfico</span>
+                <span>Manipulação Digital</span>
+                <span>Branding</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal para carrossel de imagens -->
+    <div id="portfolio-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar modal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+            <div class="modal-header">
+                <h3 id="modal-title">Título do Projeto</h3>
+                <p id="modal-description">Descrição do projeto</p>
+            </div>
+            <div class="modal-carousel">
+                <div class="modal-carousel-container">
+                    <div class="modal-carousel-track" id="modal-carousel-track">
+                        <!-- Imagens serão inseridas dinamicamente -->
+                    </div>
+                </div>
+                <button class="modal-carousel-btn modal-carousel-prev" aria-label="Imagem anterior">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <button class="modal-carousel-btn modal-carousel-next" aria-label="Próxima imagem">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="modal-carousel-indicators" id="modal-indicators">
+                    <!-- Indicadores serão inseridos dinamicamente -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sobre mim</h2>
+                <p>Conheça minha trajetória e paixão pelo design</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Iniciei minha jornada no design através da fotografia. Com isso, aprendi a amar o processo de criação do zero. Desde então, isso me levou ao design gráfico, pois isso alimenta meu amor pelo aprendizado e construção de coisas.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>150<span class="accent">+</span></h3>
+                            <p>Projetos Concluídos</p>
+                        </div>
+                        <div class="stat">
+                            <h3>98<span class="accent">%</span></h3>
+                            <p>Satisfação do Cliente</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5<span class="accent">+</span></h3>
+                            <p>Anos de Experiência</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Serviços</h2>
+                <p>Especialidades em design e criação visual</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="10" y="15" width="40" height="30" rx="3" fill="#6c757d" opacity="0.1"/>
+                            <rect x="15" y="20" width="30" height="20" rx="2" fill="#495057"/>
+                        </svg>
+                    </div>
+                    <h3>Design Gráfico</h3>
+                    <p>Criação de identidades visuais, logos, cartões de visita e materiais promocionais únicos.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="30" cy="30" r="20" fill="#6c757d" opacity="0.1"/>
+                            <circle cx="30" cy="30" r="15" fill="#495057"/>
+                        </svg>
+                    </div>
+                    <h3>Manipulação Digital</h3>
+                    <p>Edição avançada de imagens, retoque fotográfico e composições artísticas profissionais.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="15" y="10" width="30" height="40" rx="3" fill="#6c757d" opacity="0.1"/>
+                            <rect x="20" y="15" width="20" height="25" rx="2" fill="#495057"/>
+                        </svg>
+                    </div>
+                    <h3>Branding</h3>
+                    <p>Desenvolvimento de identidade visual completa para empresas e marcas pessoais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2>Portfólio</h2>
+                <p>Alguns dos meus trabalhos mais recentes</p>
+            </div>
+            <div class="portfolio-carousel">
+                <div class="carousel-container">
+                    <div class="carousel-track">
+                        <div class="portfolio-item" data-project="design-grafico">
+                            <div class="portfolio-image">
+                        <img src="src/imagens/texteImagem.jpg" alt="Design Gráfico">
+                    </div>
+                            <div class="portfolio-info">
+                                <h3>Design Gráfico</h3>
+                                <p>Criação de identidades visuais e logotipos únicos</p>
+                            </div>
+                        </div>
+                        <div class="portfolio-item" data-project="desenvolvimento-web">
+                            <div class="portfolio-image">
+                                <img src="src/imagens/texteImagem.jpg" alt="Design Gráfico">
+                            </div>
+                            <div class="portfolio-info">
+                                <h3>Desenvolvimento Web</h3>
+                                <p>Sites responsivos e aplicações modernas</p>
+                            </div>
+                        </div>
+                        <div class="portfolio-item" data-project="marketing-digital">
+                            <div class="portfolio-image">
+                                <img src="src/imagens/texteImagem.jpg" alt="Design Gráfico">
+                            </div>
+                            <div class="portfolio-info">
+                                <h3>Marketing Digital</h3>
+                                <p>Estratégias para aumentar presença online</p>
+                            </div>
+                        </div>
+                        <div class="portfolio-item" data-project="consultoria">
+                            <div class="portfolio-image">
+                               <img src="src/imagens/texteImagem.jpg" alt="Design Gráfico">
+                            </div>
+                            <div class="portfolio-info">
+                                <h3>Consultoria</h3>
+                                <p>Orientação para otimizar processos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn carousel-prev" aria-label="Projeto anterior">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <button class="carousel-btn carousel-next" aria-label="Próximo projeto">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="carousel-indicators">
+                <button class="indicator active" data-slide="0"></button>
+                <button class="indicator" data-slide="1"></button>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Vamos trabalhar juntos?</h2>
+                <p>Entre em contato para discutir seu próximo projeto</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p>maria.designer@email.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Telefone</h3>
+                        <p>(11) 99999-9999</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Localização</h3>
+                        <p>São Paulo, SP</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Seu email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Designer Studio. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
